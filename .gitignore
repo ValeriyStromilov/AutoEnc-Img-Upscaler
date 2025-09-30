@@ -1,0 +1,8 @@
+#имя файла .gitignore
+
+#игнор файлов
+logs/*.log
+output/*.png
+output/*.json
+
+__pycache__
